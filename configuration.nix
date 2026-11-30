@@ -78,6 +78,7 @@
     #./modules/other/tdarr.nix
     ./modules/other/claude.nix
     ./modules/other/dev.nix
+    ./modules/other/clowb.nix
     ./modules/other/media.nix
     ./modules/other/jellyfin-inhibit.nix
     ./modules/shell/shell.nix
@@ -92,7 +93,7 @@
     ./modules/other/shazam.nix
     ./modules/other/ComfyUI-mount.nix
     #./modules/other/rustdesk.nix
-    ./modules/other/scanner.nix
+    #./modules/other/scanner.nix
     #./modules/other/office.nix
     #./modules/other/sweethome.nix
     #./modules/other/comfyui.nix
