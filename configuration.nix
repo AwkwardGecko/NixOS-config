@@ -98,6 +98,7 @@
     #./modules/other/sweethome.nix
     #./modules/other/comfyui.nix
     ./modules/other/pandoc.nix
+    ./modules/other/localsend.nix
 
     ./modules/other/signal/signal.nix
   ];
