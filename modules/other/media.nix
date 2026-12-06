@@ -30,6 +30,7 @@
     programs.yt-dlp = {
       enable = true;
       settings = {
+        cookies-from-browser = "firefox";
         merge-output-format = "mkv";
         format = "bv*+ba/b";
         embed-metadata = true;
