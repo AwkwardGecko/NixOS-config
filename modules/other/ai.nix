@@ -98,4 +98,3 @@
 #   home.file.".cache/thumbnails".source =
 #     config.lib.file.mkOutOfStoreSymlink "${comfyuiDir}/.thumbnails";
 #};
-
