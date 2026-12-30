@@ -15,6 +15,7 @@
   services.comfyui = {
     enable = true;
     enableManager = true;
+    #dataDir = "/home/zozano/.local/share/ComfyUI";
   };
 
   nixpkgs.config.cudaSupport = true;

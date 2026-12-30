@@ -12,7 +12,7 @@
     efi.canTouchEfiVariables = true;
   };
 
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelPackages = pkgs.linuxPackages;
 
   boot.plymouth.enable = true;
   #boot.initrd.systemd.enable = true;

@@ -56,7 +56,7 @@
     pyenv
     python3
     python312Packages.numpy
-    python312Packages.opencv-python
+    #python312Packages.opencv-python
     sqlite
     uv
   ];
